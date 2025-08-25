@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESL Mystery Box Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div class="game-wrapper container" id="game-wrapper">
+        <!-- Setup Interface -->
+        <div class="interface-container active" id="setup-interface">
+            <div class="setup-section">
+                <h2>Welcome to Mystery Box!</h2>
+                <div class="team-selection mb-4">
+                    <label><input type="radio" name="numTeams" value="2" checked> 2 Teams</label>
+                    <label><input type="radio" name="numTeams" value="3"> 3 Teams</label>
+                    <label><input type="radio" name="numTeams" value="4"> 4 Teams</label>
+                    <label><input type="radio" name="numTeams" value="5"> 5 Teams</label>
+                </div>
+                <div class="sentence-input-area">
+                    <label for="sentences-textarea" id="sentence-input-label">Enter 16 sentences for 2 teams:</label>
+                    <textarea id="sentences-textarea" placeholder="Enter one sentence per line..."></textarea>
+                    <p id="sentence-hint" class="sentence-hint"></p>
+                </div>
+                <button id="startGameButton" class="game-button">Start Game</button>
+            </div>
+        </div>
+
+        <!-- Game Play Interface -->
+        <div class="interface-container" id="game-play-interface">
+            <div class="game-play-section">
+                <div class="team-scores" id="team-scores">
+                    <!-- Team scores will be dynamically inserted here -->
+                </div>
+                <div class="cards-grid" id="cards-grid">
+                    <!-- Cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Over Interface -->
+        <div class="interface-container" id="game-over-interface">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">Game Over!</h2>
+            <div class="flex flex-col sm:flex-row gap-6">
+                <button id="playAgainButton" class="game-button bg-green-500 hover:bg-green-600">Play Again</button>
+                <button id="quitButton" class="game-button bg-red-500 hover:bg-red-600">Quit</button>
+            </div>
+        </div>
+
+        <!-- Overlay for Card Content -->
+        <div class="overlay hidden" id="overlay">
+            <div class="overlay-content" id="overlay-content">
+                <!-- Content will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Winner Announcement -->
+        <div class="winner-announcement hidden" id="winner-announcement">
+            <span id="winner-text"></span>
+        </div>
+
+        <!-- Bottom Control Buttons (visibility managed by JS) -->
+        <div class="control-buttons">
+            <button id="backButton" class="game-button bg-gray-500 hover:bg-gray-600" style="display: none;">&lt;--Back</button>
+            <button id="fullscreenButton" class="game-button bg-purple-500 hover:bg-purple-600" style="display: none;">Fullscreen</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>    
+</body>
+</html>
