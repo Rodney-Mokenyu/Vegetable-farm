@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GreenHarvest Farms</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f9f4;
+      color: #333;
+    }
+    header {
+      background: #6ab04c;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 1rem;
+    }
+    .card-content h3 {
+      margin: 0 0 0.5rem;
+      color: #6ab04c;
+    }
+    .card-content p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+    .testimonials {
+      background: #eafaf1;
+      padding: 2rem;
+      text-align: center;
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .testimonial {
+      background: white;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .testimonial img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 0.5rem;
+    }
+    .testimonial p {
+      font-style: italic;
+      font-size: 0.95rem;
+      color: #555;
+    }
+    .testimonial strong {
+      display: block;
+      margin-top: 0.5rem;
+      color: #2d3436;
+    }
+    footer {
+      background: #2d3436;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    footer a {
+      color: #81ecec;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>GreenHarvest Farms</h1>
+    <p>Fresh, organic vegetables delivered from our fields to your doorstep</p>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2018/03/22/02/14/food-3249037_1280.jpg" alt="Lettuce">
+      <div class="card-content">
+        <h3>Why Our Lettuce Stays Crisp</h3>
+        <p>Discover our unique hydroponic method that keeps greens fresh longer.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2016/07/11/00/18/carrots-1508847_1280.jpg" alt="Carrots">
+      <div class="card-content">
+        <h3>Carrots with a Crunch</h3>
+        <p>Grown in mineral-rich soil, our carrots pack flavor and nutrition.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2021/10/11/11/12/countryside-6700296_1280.jpg" alt="Farm">
+      <div class="card-content">
+        <h3>Meet the Farmers</h3>
+        <p>Get to know the passionate team behind your weekly veggie box.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=80&q=80" alt="Maria">
+        <p>“The freshness is unmatched. My kids actually eat their veggies now!”</p>
+        <strong>Maria L., Bangkok</strong>
+      </div>
+      <div class="testimonial">
+        <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=80&q=80" alt="James">
+        <p>“I love knowing exactly where my food comes from. The blog is a bonus!”</p>
+        <strong>James T., Chiang Mai</strong>
+      </div>
+      <div class="testimonial">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=80" alt="Amina">
+        <p>“Fast delivery, beautiful packaging, and the carrots? Unreal.”</p>
+        <strong>Amina R., Phuket</strong>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GreenHarvest Farms</p>
+    <p>
+      <a href="#">Shop Produce</a> |
+      <a href="#">Blog</a> |
+      <a href="#">Contact Us</a>
+    </p>
+  </footer>
+
+  <script>
+    console.log("Welcome to GreenHarvest Farms!");
+  </script>
+
+</body>
+</html>
